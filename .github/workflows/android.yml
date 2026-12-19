@@ -37,5 +37,4 @@ jobs:
         run: gradle assembleDebug
 
       - name: Upload APK
-        uses: actions/upload-artifact@v4
-        
+        uses: actions/upload-artifa
